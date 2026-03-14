@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            The creapy hide and seak in Basement
+        </title>
+        <style>
+            body.dark {
+                color: rgb(255, 23, 23);
+                background: black;
+            }
+            button {
+                display: block;
+                margin: 5px;
+            }
+            .textEntry {
+                margin-top: 12px;
+                margin-bottom: 15px;
+
+            }
+        </style>
+    </head>
+    <body>
+        <h1>
+            The hide and seak
+        </h1>
+        <p id="Story"> I want to find my frind hidden in Basement</p>
+        <button onclick="goDark()">Get into the Mood</button>
+        <div class="testentry">Type your name here if you dare
+        <input type="text" id="naem"></input></div>
+        <button onclick="typeAndScream()">please don't Click me!</button>
+         <button onclick="finishTheStory()">Tell Me What Happened!</button>
+        <script>
+            function typeAndScream() {
+                var personName = document.getElementById("name").value;
+                alert("I told you not to do that" + personName);
+            }
+            function goDark() {
+                document.body.className = "dark";
+            }
+            function finishTheStory() {
+                document.getElementById("story").innerHTML = "So I carefully searched the whole Basement and I found you.There are you";
+            }
+        </script>
+    </body>
+</html>
